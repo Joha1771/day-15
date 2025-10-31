@@ -1,0 +1,130 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__wrapper {
+    display: flex;
+    gap: 176px;
+    padding: 16px 141px;
+}
+
+.header__container {
+    background-color: #28293E;
+    width: 100%;
+}
+
+.header__navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__navbar-list {
+    display: flex;
+    gap: 100px;
+}
+
+.header__navbar-link {
+    color: #FFFFFF;
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+text-align: center;
+
+}
+
+.header__button {
+    display: flex;
+    align-items: center;
+}
+
+.header__button button {
+    color: #FFFFFF;
+    border: 1px solid white;
+    padding: 18px 34px 16px 34px;
+    border-radius: 8px;
+    font-family: "Epilogue";
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+.header__button button:hover{
+    background-color: #fff;
+    color: #28293E;
+    transition: 0.4s;
+}
+.header__button img{
+    display: none;
+}
+.hero__button1 button:hover{
+    background-color: #28293E;
+    color: #EF6D58;
+    border: 1px solid #FFFFFF;
+    transition: 0.4s;
+    box-shadow: inset 0px 0px 34px 0px rgba(239, 109, 88, 0.57);
+}
+@media (min-width: 320px) and (max-width: 640px) {
+    .header__navbar{
+        display: none;
+    }
+    .header{
+        display: flex;
+    }
+    .header__button button{
+        display: none;
+    }
+    .header__button img{
+        display: flex;
+    }
+    .hero__wrapper{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .hero-images{
+        position: absolute;
+        right: 100px;
+    }
+    .hero__title h1{
+        font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 56px;
+line-height: 64px;
+
+    }
+    .about__company-wrapper{
+        display: flex;
+        padding-left: 100px;
+        padding-right: 100px;
+    
+    }
+    .about__content-wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+    .projects__rates{
+        display: flex;
+        flex-direction: column;
+    }
+    .projects__content-wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+    .features__video{
+        display: flex;
+        flex-direction: column;
+    }
+    .features__main{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+}

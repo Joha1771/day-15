@@ -1,0 +1,136 @@
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero__container{
+    background-color: #28293E;
+    width: 100%;
+}
+.hero__wrapper{
+    display: flex;
+    gap: 87px;
+    padding: 118px 155px;
+
+}
+.hero-images{
+    display: flex;
+justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 570px;
+    height: 602px;
+}
+.hero-image4{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+}
+.hero-image1, .hero-image2, .hero-image3, .hero-image5, .hero-image6, .hero-image7, .hero-image8, .hero-image9, .hero-image10{
+position: absolute;
+}
+.hero-image1{
+left: 0;
+top: 0;
+}
+.hero-image2{
+top: 3%;
+left: 4%;
+}
+.hero-image3{
+left: 56%;
+top: 12%;
+}
+.hero-image5{
+left: 62%;
+top: 17%;
+}
+.hero-image6{
+right: 0%;
+top: 23%;
+}
+.hero-image7{
+left: 50%;
+top: 38%;
+}
+.hero-image8{
+left: 0;
+bottom: 30%;
+}
+.hero-image9{
+bottom:8%;
+left: 6%;
+}
+.hero-image10{
+bottom: 0%;
+right: 35%;
+}
+
+.hero__content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+.hero__suptitle{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #EF6D58;
+}
+.hero__title{
+font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 33px;
+line-height: 80px;
+letter-spacing: -2px;
+color: #FFFFFF;
+
+}
+.hero__description p{
+font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0px;
+color: #FFFFFFA3;
+}
+.hero__buttons{
+    padding-top: 10px;
+    display: flex;
+    gap: 46px;
+}
+.hero__button1 button{
+    font-family: "Epilogue";
+font-weight: 900;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+text-transform: uppercase;
+padding: 18px 23px 16px 23px;
+border-radius: 8px;
+background-color: #EF6D58;
+color: #FFFFFF;
+}
+.hero__button2{
+    display: flex;
+    align-items: center;
+}
+.hero__button2 button{
+    font-family: "Epilogue";
+font-weight: 900;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+text-transform: uppercase;
+color: #FFFFFF;
+}

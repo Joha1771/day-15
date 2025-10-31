@@ -1,0 +1,115 @@
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about__container{
+    background-color: #FDF0E9;
+    width: 100%;
+}
+
+.about__wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 73px 0; 
+}
+
+.about__company-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 146px;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+    max-width: 1140px; 
+}
+
+.about__company-wrapper img {
+    width: 147px; 
+}
+
+.about__wrapper hr {
+    width: 100%;
+    max-width: 1140px;
+    border: none;
+    border-top: 1px solid #F3D1BF; 
+}
+.about__content-wrapper{
+    display: flex;
+    gap: 130px;
+    padding-top: 101px;
+    align-items: center;
+}
+.about__content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about__suptitle{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #EF6D58;
+}
+.about__title{
+    font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 64px;
+color: #391400;
+}
+.about__subtitle{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400;
+}
+.about__description{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400A3;
+}
+.about__button button{
+    font-family: "Epilogue";
+font-weight: 900;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+text-transform: uppercase;
+color: #391400;
+padding: 18px 33px 16px 33px;
+background-color: #FFFFFF;
+box-shadow: 0px 3px 9px 0px #39140014;
+border-radius: 8px;
+}
+.projects__rate1:hover{
+    box-shadow: inset 0px 0px 43px 13px rgba(231, 189, 166, 0.70);
+    transition: 0.4s;
+    cursor: pointer;
+}
+.projects__rate2:hover{
+    box-shadow: inset 0px 0px 43px 13px rgba(231, 189, 166, 0.70);
+    transition: 0.4s;
+    cursor: pointer; 
+}
+.projects__rate3:hover{
+    box-shadow: inset 0px 0px 43px 13px rgba(231, 189, 166, 0.70);
+    transition: 0.4s;
+    cursor: pointer; 
+}
+

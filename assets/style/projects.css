@@ -1,0 +1,134 @@
+.projects{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.projects__container{
+    background-color: #FDF0E9;
+    width: 100%;
+}
+.projects__wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 140px;
+
+}
+.projects__rates{
+    display: flex;
+
+}
+.projects__rate1, .projects__rate2, .projects__rate3{
+    padding: 45px 145px 38px 48px;
+    border: 1px solid #F3D1BF;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.projects__rate1 h3, .projects__rate2 h3, .projects__rate3 h3{
+    font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 48px;
+letter-spacing: 0px;
+
+}
+.projects__rate1 p, .projects__rate2 p, .projects__rate3 p{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0px;
+
+}
+.projects__content-wrapper{ 
+    display: flex;
+    gap: 130px;
+}
+.projects__content{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+.projects__content-suptitle p{
+    font-family: "EpilogueA";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #EF6D58;
+}
+.projects__content-title h2{
+font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 48px;
+letter-spacing: 0px;
+color: #391400;
+}
+.projects__content-description{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400A3;
+}
+.projects__content-button button{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400;
+}
+.projects__content-columns{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+ .projects__column2{
+display: flex;
+gap: 54px;
+align-items: center;
+justify-content: center;
+}
+.projects__column1{
+    display: flex;
+    gap: 66px;
+    align-items: center;
+}
+ .projects__column3{
+    display: flex;
+    gap: 66px;
+    align-items: center;
+ }
+.projects__column1 h2, .projects__column2 h2, .projects__column3 h2{
+    font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 72px;
+line-height: 80px;
+letter-spacing: -2px;
+color: #391400;
+}
+.projects__column1 p, .projects__column2 p, .projects__column3 p{
+    font-family: "Epilogue";
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400;
+}

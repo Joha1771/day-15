@@ -1,0 +1,126 @@
+.features{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+.features__container{
+    background-color: #FDF0E9;
+    width: 100%;
+}
+
+
+.features__video-content{
+    display: flex;
+    gap: 17px;
+}
+.features__video-suptitle p{
+font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #EF6D58;
+}
+.features__video-title h2{
+   font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 48px;
+letter-spacing: 0px;
+ color: #391400;
+}
+.features__video-description p{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400A3;
+}
+.features__wrapper{
+    display: flex;
+    gap: 130px;
+    align-items: center;
+    justify-content: center;
+        padding-top: 130px;
+        flex-direction: column;
+ }
+.features__video{
+    display: flex;
+    gap: 130px;
+    align-items: center;
+}
+.features__video-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.projects__wrapper hr{
+        width: 100%;
+    max-width: 1140px;
+    border: none;
+    border-top: 1px solid #F3D1BF; 
+}
+.features__main{
+    display: flex;
+    gap: 171px;
+    align-items: center;
+}
+.features__main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+.features__main-suptitle p{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #EF6D58;
+}
+.features__main-title h2{
+    font-family: "Epilogue";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 56px;
+line-height: 64px;
+letter-spacing: -1px;
+color: #391400;
+}
+.features__main-description p{
+    font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400;
+}
+.features__main-columns{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.features__column1, .features__column2, .features__column3{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+.features__column1-description p, .features__column2-description p, .features__column3-description p{
+font-family: "Epilogue";
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #391400A3;
+}
